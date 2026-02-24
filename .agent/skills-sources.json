@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "description": "Skill-Quellen für automatischen Download",
+  "sources": {
+    "openclaw-repo": {
+      "name": "OpenClaw Repository",
+      "baseUrl": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills",
+      "listUrl": "https://api.github.com/repos/openclaw/openclaw/contents/skills",
+      "type": "github-directory",
+      "enabled": true
+    },
+    "openclaw-skills-archive": {
+      "name": "OpenClaw Skills Archive",
+      "baseUrl": "https://raw.githubusercontent.com/openclaw/skills/main/skills",
+      "listUrl": "https://api.github.com/repos/openclaw/skills/contents/skills",
+      "type": "github-directory",
+      "enabled": true
+    },
+    "clawhub": {
+      "name": "ClawHub Registry",
+      "baseUrl": "https://clawhub.com",
+      "apiUrl": "https://clawhub.com/api",
+      "type": "clawhub",
+      "enabled": true
+    },
+    "openclawskills-org": {
+      "name": "OpenClaw Skills Directory",
+      "baseUrl": "https://openclawskills.org",
+      "type": "web-directory",
+      "enabled": true
+    }
+  },
+  "local": {
+    "directory": ".agent/skills",
+    "backupDirectory": ".agent/skills-backup"
+  },
+  "install": {
+    "autoBackup": true,
+    "overwriteExisting": false,
+    "validateFormat": true
+  }
+}

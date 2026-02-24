@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "description": "Activi Agent Konfiguration für Skills und Workflows",
+  "skills": {
+    "autoLoad": true,
+    "directories": [
+      "./.agent/skills",
+      "./skills",
+      "~/.agents/skills"
+    ],
+    "project": [
+      "./.agent/skills/admin-dashboard/SKILL.md",
+      "./.agent/skills/monitoring/SKILL.md",
+      "./.agent/skills/auth/SKILL.md"
+    ],
+    "global": [
+      "./skills/common/SKILL.md"
+    ]
+  },
+  "workflows": {
+    "directory": "./.agent/workflows",
+    "autoLoad": false
+  },
+  "agents": {
+    "defaultSkills": [
+      "./.agent/skills/admin-dashboard/SKILL.md"
+    ],
+    "passToSubagents": true
+  }
+}
