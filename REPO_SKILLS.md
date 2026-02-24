@@ -1,4 +1,4 @@
-# OpenClaw Repository - Skills Übersicht
+# Skills-Repository – Übersicht (externe Quelle)
 
 ## ✅ Ergebnis: Skills verfügbar
 
@@ -137,16 +137,15 @@ https://raw.githubusercontent.com/openclaw/openclaw/main/skills/github/SKILL.md
 
 ## 🔗 Weitere Ressourcen
 
-- **OpenClaw Docs (Skills):** https://docs.openclaw.ai/skills
-- **ClawHub (Registry):** https://clawhub.com
-- **OpenClaw Skills Directory:** https://openclawskills.org
-- **GitHub Skills Archiv:** https://github.com/openclaw/skills
+- ClawHub (Registry): https://clawhub.com
+- Skills Directory: https://openclawskills.org
+- GitHub Skills Archiv: https://github.com/openclaw/skills
 
 ---
 
 ## ⚠️ Wichtige Hinweise
 
-1. **Format kompatibel:** OpenClaw Skills nutzen `SKILL.md` Format (wie dein Projekt)
+1. **Format kompatibel:** Skills nutzen `SKILL.md`-Format (wie Activi)
 2. **YAML Frontmatter:** Skills haben Metadaten im Frontmatter
 3. **Dependencies:** Manche Skills brauchen Binaries oder API-Keys
 4. **Nicht automatisch installieren:** Erst prüfen, dann kopieren

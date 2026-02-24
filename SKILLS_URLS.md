@@ -1,8 +1,8 @@
-# OpenClaw Skills - Direkte URLs zum Prüfen
+# Skills – Direkte URLs und Quellen
 
 ## 🔍 Haupt-Quellen
 
-### 1. OpenClaw Skills Directory (Empfohlen)
+### 1. Skills Directory (externe Quelle)
 **URL:** https://openclawskills.org  
 **Skills:** 6,315 Skills  
 **Features:** Suche, Filter, Kategorien, Dependencies, Risk-Labels  
@@ -28,7 +28,7 @@
 
 ---
 
-### 3. ClawHub (Offizielles Registry)
+### 3. ClawHub (Registry)
 **URL:** https://clawhub.com  
 **Skills:** 5,700+ Skills  
 **CLI-Tool:** `npm i -g clawhub`
@@ -37,7 +37,7 @@
 
 ## 📋 Wie prüfen?
 
-### Option 1: OpenClaw Skills Directory
+### Option 1: Skills Directory
 1. Gehe zu: https://openclawskills.org/skills
 2. Suche nach Skill-Namen oder Kategorie
 3. Klicke auf Skill → siehst Dependencies, Risk-Level, Source-Link
@@ -60,19 +60,18 @@ clawhub info <skill-name>  # Zeigt Details ohne Installation
 
 ## ⚠️ Wichtige Hinweise
 
-1. **Nicht alle Skills sind sicher** - prüfe Risk-Labels
-2. **Dependencies prüfen** - manche brauchen API-Keys
-3. **Format kompatibel** - OpenClaw Skills nutzen auch SKILL.md Format
-4. **Nicht automatisch installieren** - erst prüfen, dann kopieren
+1. **Nicht alle Skills sind sicher** – prüfe Risk-Labels
+2. **Dependencies prüfen** – manche brauchen API-Keys
+3. **Format kompatibel** – Skills nutzen SKILL.md-Format
+4. **Nicht automatisch installieren** – erst prüfen, dann kopieren
 
 ---
 
-## 🔗 Nützliche Links
+## 🔗 Externe Links
 
-- **OpenClaw Docs:** https://docs.openclaw.ai
-- **ClawHub Docs:** https://docs.openclaw.ai/tools/clawhub
-- **Skills CLI Docs:** https://docs.openclaw.ai/cli/skills
-- **GitHub Issues:** https://github.com/openclaw/skills/issues
+- ClawHub Docs: https://docs.openclaw.ai/tools/clawhub
+- Skills CLI Docs: https://docs.openclaw.ai/cli/skills
+- GitHub Issues: https://github.com/openclaw/skills/issues
 
 ---
 

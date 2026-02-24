@@ -171,16 +171,16 @@ TLS + optionales Pinning kann für WS in Remote-Setups aktiviert werden.
 
 ## Activi-spezifische Anpassungen
 
-### Unterschiede zu OpenClaw:
+### Technische Anpassungen:
 
 1. **Branding:**
    - Gateway heißt "Activi Gateway"
-   - Canvas-Pfad: `/__activi__/canvas/` statt `/__openclaw__/canvas/`
-   - Environment-Variablen: `ACTIVI_GATEWAY_TOKEN` statt `OPENCLAW_GATEWAY_TOKEN`
+   - Canvas-Pfad: `/__activi__/canvas/`
+   - Environment-Variablen: `ACTIVI_GATEWAY_TOKEN`
 
 2. **Skills-System:**
    - Skills werden von erlaubten Quellen geladen (Whitelist)
-   - Rebranding-Layer entfernt OpenClaw-Referenzen automatisch
+   - Rebranding-Layer für einheitliche Referenzen
    - Security-Scanner prüft alle Skills vor Installation
 
 3. **Agent-Swarm:**
@@ -212,4 +212,4 @@ TLS + optionales Pinning kann für WS in Remote-Setups aktiviert werden.
 ---
 
 **Letzte Aktualisierung:** 24. Februar 2026  
-**Basiert auf:** OpenClaw Gateway Architecture (angepasst für Activi)
+**Gateway-Architektur für Activi**

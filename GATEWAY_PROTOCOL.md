@@ -271,4 +271,4 @@ Clients können State-Versionen tracken um Gaps zu erkennen.
 ---
 
 **Letzte Aktualisierung:** 24. Februar 2026  
-**Basiert auf:** OpenClaw Gateway Protocol (angepasst für Activi)
+**Gateway-Protokoll für Activi**

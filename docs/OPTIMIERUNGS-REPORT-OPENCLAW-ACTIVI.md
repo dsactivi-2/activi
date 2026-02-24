@@ -149,7 +149,7 @@ Siehe: `docs/AGENT-SWARM-WORKFLOW.md`
 
 | # | Vorschlag | Aufwand |
 |---|-----------|---------|
-| 1 | OPENCLAW_SKILLS_URLS.md: Tippfehler `clawdhub.com` → `clawhub.com` korrigieren | Niedrig |
+| 1 | SKILLS_URLS.md: Tippfehler `clawdhub.com` → `clawhub.com` korrigieren | Niedrig |
 | 2 | Install-Anleitung für OpenClaw + ClawHub in README | Niedrig |
 | 3 | Workflow-Diagramm (Mermaid) für full_pipeline | Niedrig |
 
@@ -157,7 +157,7 @@ Siehe: `docs/AGENT-SWARM-WORKFLOW.md`
 
 ## 5. Nächste Schritte
 
-1. **Sofort:** OPENCLAW_SKILLS_URLS.md prüfen (clawdhub vs clawhub)
+1. **Sofort:** SKILLS_URLS.md prüfen (clawdhub vs clawhub)
 2. **Kurzfristig:** OpenClaw CLI installieren, `openclaw skills check` im Projekt ausführen
 3. **Mittelfristig:** ClawHub-Installation in `.agent/skills/` konfigurieren
 4. **Optional:** Erweiterte Rollen-Prompts und Handover-Format in activi-agents integrieren
