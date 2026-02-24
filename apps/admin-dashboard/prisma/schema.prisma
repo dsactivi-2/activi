@@ -1,0 +1,120 @@
+// Activi Admin Dashboard - Database Schema
+// Basierend auf ARCHITECTURE.md
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// =============================================================================
+// Users & Authentication
+// =============================================================================
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  role         UserRole @default(VIEWER)
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  @@map("users")
+}
+
+enum UserRole {
+  ADMIN
+  VIEWER
+}
+
+// =============================================================================
+// Metrics (Time-Series)
+// =============================================================================
+
+model Metric {
+  id         String   @id @default(uuid())
+  metricType String   @map("metric_type")
+  value      Decimal  @db.Decimal(10, 2)
+  timestamp  DateTime
+  metadata   Json?    @db.JsonB
+
+  @@index([timestamp])
+  @@index([metricType])
+  @@map("metrics")
+}
+
+// =============================================================================
+// Logs
+// =============================================================================
+
+model Log {
+  id        String   @id @default(uuid())
+  level     LogLevel
+  message   String   @db.Text
+  source    String?
+  metadata  Json?    @db.JsonB
+  timestamp DateTime @default(now())
+
+  @@index([timestamp])
+  @@index([level])
+  @@map("logs")
+}
+
+enum LogLevel {
+  INFO
+  WARNING
+  ERROR
+  SUCCESS
+}
+
+// =============================================================================
+// Alert Rules
+// =============================================================================
+
+model AlertRule {
+  id                    String   @id @default(uuid())
+  name                  String
+  metricType            String   @map("metric_type")
+  threshold             Decimal  @db.Decimal(10, 2)
+  condition             AlertCondition
+  enabled               Boolean  @default(true)
+  notificationChannels  Json?    @map("notification_channels") @db.JsonB
+  createdAt             DateTime @default(now()) @map("created_at")
+
+  alerts Alert[]
+
+  @@map("alert_rules")
+}
+
+enum AlertCondition {
+  GT  // greater than
+  LT  // less than
+  EQ  // equal
+}
+
+// =============================================================================
+// Alert History
+// =============================================================================
+
+model Alert {
+  id          String    @id @default(uuid())
+  ruleId      String    @map("rule_id")
+  metricValue Decimal?  @map("metric_value") @db.Decimal(10, 2)
+  triggeredAt DateTime  @default(now()) @map("triggered_at")
+  resolvedAt  DateTime? @map("resolved_at")
+  status      AlertStatus
+
+  rule AlertRule @relation(fields: [ruleId], references: [id], onDelete: Cascade)
+
+  @@index([ruleId])
+  @@index([triggeredAt])
+  @@index([status])
+  @@map("alerts")
+}
+
+enum AlertStatus {
+  ACTIVE
+  RESOLVED
+}
