@@ -68,8 +68,8 @@ export async function middleware(request: NextRequest) {
     })
   }
 
-  // Protected pages
-  if (pathname.startsWith('/dashboard') || pathname === '/') {
+  // Protected pages (inkl. Admin)
+  if (pathname.startsWith('/dashboard') || pathname === '/' || pathname.startsWith('/admin')) {
     const token = await getAuthToken()
 
     if (!token) {
